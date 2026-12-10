@@ -35,6 +35,9 @@ function Get-SyncMap {
             (Join-Path $_root 'vpr7\js\progress-client.js'),
             (Join-Path $_root 'na-web\js\progress-client.js')
         )
+        (Join-Path $_shared 'js\attempts-client.js') = @(
+            (Join-Path $_root 'oge-web\js\attempts-client.js')
+        )
         # tracking-client.js каноничен в auth-web, а не в na-web/shared
         (Join-Path $_root 'auth-web\assets\js\tracking-client.js') = @(
             (Join-Path $_root 'oge-web\js\tracking-client.js'),

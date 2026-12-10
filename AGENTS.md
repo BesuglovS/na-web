@@ -9,7 +9,7 @@
 
 1. **`shared/` — канонический источник** для экосистемы. Файлы там копируются (не через package/submodule)
    в другие репозитории, чтобы каждый проект оставался само-деплоящимся:
-   - `shared/js/progress-client.js`, `shared/js/progress-sync/*`
+   - `shared/js/progress-client.js`, `shared/js/attempts-client.js`, `shared/js/progress-sync/*`
    - `shared/php/auth-client/AuthClient.php` (используется auth-web/contest/j/ai)
    - `shared/php/progress-reporter/ProgressReporter.php`
    - `shared/css/design-tokens.css`
@@ -49,7 +49,7 @@ python -m http.server 8000       # локальный dev-сервер
 index.html               # лендинг: карточки курсов, uptime, прогресс по курсам
 data/projects.json       # реестр 12 проектов (source of truth для карточек)
 shared/                  # КАНОНИЧЕСКИЕ файлы экосистемы + sync.ps1 (см. крит. правило 1)
-  js/progress-client.js, progress-sync/*, css/design-tokens.css
+  js/progress-client.js, attempts-client.js, progress-sync/*, css/design-tokens.css
   php/auth-client/AuthClient.php, php/progress-reporter/ProgressReporter.php
 css/                     # styles + design-tokens (общие токены --na-*)
 js/script.js, uptime.js, progress-summary.js, tracking-client.js
